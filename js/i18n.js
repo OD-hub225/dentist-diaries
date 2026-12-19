@@ -1,4 +1,4 @@
-/*! © 2026 Click. All rights reserved. Unauthorized copying or reuse is prohibited. */
+/*! © 2026 Click Digital Agency. All rights reserved. Unauthorized copying or reuse is prohibited. */
 /* Dentist Diaries — translations.
    English page text lives in index.html; this file holds Arabic for it,
    plus both languages for everything the scripts build (services, booking…). */
@@ -165,7 +165,7 @@ window.DD_I18N = {
     "why.5t": "زيارات حقيقية قدام الكل",
     "why.5p": "يومياتها على إنستجرام بتوري زيارات حقيقية، فتعرف هتلاقي إيه قبل ما تدخل.",
 
-    "credit": "تصميم وبرمجة الموقع © 2026 <strong>Click</strong>. جميع الحقوق محفوظة.",
+    "credit": "تصميم وبرمجة الموقع © 2026 <strong>Click Digital Agency</strong>. جميع الحقوق محفوظة.",
     "svc.title": "كل اللي ابتسامة طفلك محتاجاها… في مكان واحد هادي.",
     "svc.lead": "اللي مركزة عليه دلوقتي في الأول: إنقاذ سنان اللبن بدل خلعها. دوس على أي خدمة واحجزها.",
     "sl.prev": "الخدمات اللي فاتت",

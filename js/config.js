@@ -1,4 +1,4 @@
-/*! © 2026 Click. All rights reserved. Unauthorized copying or reuse is prohibited. */
+/*! © 2026 Click Digital Agency. All rights reserved. Unauthorized copying or reuse is prohibited. */
 /* =====================================================================
    DENTIST DIARIES — SITE SETTINGS
    Everything the clinic may need to change lives in this one file.
