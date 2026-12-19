@@ -1,0 +1,12 @@
+{
+  "name": "Dentist Diaries | Dr. Nadine Elshayal",
+  "short_name": "Dentist Diaries",
+  "description": "Gentle pediatric dentistry with Dr. Nadine Elshayal. Book a visit online.",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#FBF6EF",
+  "theme_color": "#BE2F64",
+  "icons": [
+    { "src": "favicon.svg", "sizes": "any", "type": "image/svg+xml" }
+  ]
+}
